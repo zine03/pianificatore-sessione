@@ -1,0 +1,4 @@
+librerie/*.jar
+file_caricati/*
+.DS_Store
+bin/
